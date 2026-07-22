@@ -1,4 +1,4 @@
-# uptime-kuma-as-conf
+# uptime-kuma-autoconf
 
 [Uptime Kuma](https://github.com/louislam/uptime-kuma) with its admin user, Discord notifier and monitors auto-provisioned from env vars on first boot (idempotent).
 
