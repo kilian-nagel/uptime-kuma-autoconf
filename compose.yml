@@ -1,0 +1,16 @@
+
+services:
+  uptime:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: uptime-kuma-autoconfig
+    env_file:
+      - .env
+    ports:
+      - 3010:3010
+    volumes:
+      - uptime-kuma-data:/app/data
+
+volumes:
+  uptime-kuma-data:
